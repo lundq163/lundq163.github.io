@@ -23,3 +23,9 @@ scientific-data:
   publisher: Nature Portfolio
   publisher_logo: /images/logos/nature-portfolio.svg
   publisher_shift: 5%
+nature-communications:
+  journal: Nature Communications
+  journal_logo: /images/logos/nature-communications.svg
+  publisher: Nature Portfolio
+  publisher_logo: /images/logos/nature-portfolio.svg
+  publisher_shift: 5%
